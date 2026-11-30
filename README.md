@@ -13,6 +13,7 @@ This repository contains:
 
 - Python >= 3.13
 - [uv](https://docs.astral.sh/uv/) (Python package manager)
+- Tested on MacOS, M3. The shell scripts should work on ubuntu, but not windows. 
 
 ## Setup
 
