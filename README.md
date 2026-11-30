@@ -22,12 +22,6 @@ uv sync
 
 ## Reproduce Results
 
-### Run unit tests
-
-```sh
-uv run pytest tests/ -v
-```
-
 ### Re-run technical evaluation (optional)
 
 Pre-computed results are included (`raw*.pkl`, `processed*.csv`). To re-run from scratch:
