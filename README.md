@@ -31,7 +31,7 @@ cd evaluation
 bash run_studies.sh --seq    # sequential; drop --seq for parallel via tmux
 ```
 
-This runs all three studies. Each study checkpoints progress, so interrupted runs resume.
+This runs all three studies. Each study checkpoints progress, so interrupted runs resume. However, this will take a while to run. 
 
 ### Statistical analysis
 
