@@ -1,0 +1,74 @@
+# benchmark.yaml
+# Schema: weights (not offsets), per-component reward_scale, reward_type.
+
+bounds: [-2, 2]
+
+# Global default (overridden per-component below).
+reward_scale: 200.0
+
+# "inverse" = 1/(1+f/s).  "exp" = exp(-f/s) (legacy, not recommended).
+reward_type: inverse
+
+translation_scale: 0.5   # delta_c ~ Uniform(-0.5, 0.5)^d per trial
+noise_std: 0.05
+
+optimizer:
+  T: 30          # total iterations per run
+  n_sobol: 3     # initial Sobol samples
+  n_sobol_new: 3 # Sobol samples along each newly-added dim before switching to EI
+
+# --- Components ---
+# All components: Rosenbrock, 3 params, weight=1.0.
+# Rosenbrock min at u=(1,...,1) -> x_j = 1/scale_j + delta_j, away from midpoint 0.
+# NOTE: x=0 (bounds midpoint) is systematically near-optimal because delta~U(-0.5,0.5)
+# and 1/scale>0. The n_sobol_new parameter in the optimizer ensures newly-added dims
+# get Sobol exploration rather than immediately querying at x=0.
+#
+# reward_scale=200 calibrated so g_median ~0.16 and GP lengthscales stay in
+# the informative range (~0.2-0.5) rather than saturating at the upper bound.
+# Use landscape_summary() to verify.
+# TRUE_OPTIMUM = 7.0 (7 components x weight 1.0).
+
+components:
+
+  - indices: [0, 1, 2]
+    weight: 1.0
+    base_fn: rosenbrock
+    axis_scales: [1.2, 0.75, 1.8]
+    reward_scale: 200.0
+
+  - indices: [3, 4, 5]
+    weight: 1.0
+    base_fn: rosenbrock
+    axis_scales: [0.9, 1.5, 0.65]
+    reward_scale: 200.0
+
+  - indices: [6, 7, 8]
+    weight: 1.0
+    base_fn: rosenbrock
+    axis_scales: [1.6, 1.1, 0.8]
+    reward_scale: 200.0
+
+  - indices: [9, 10, 11]
+    weight: 1.0
+    base_fn: rosenbrock
+    axis_scales: [0.5, 1.3, 1.9]
+    reward_scale: 200.0
+
+  - indices: [12, 13, 14]
+    weight: 1.0
+    base_fn: rosenbrock
+    axis_scales: [1.0, 0.6, 1.4]
+    reward_scale: 200.0
+
+  - indices: [15, 16, 17]
+    weight: 1.0
+    base_fn: rosenbrock
+    axis_scales: [0.5, 1.3, 1.9]
+    reward_scale: 200.0
+
+  - indices: [18, 19, 20]
+    weight: 1.0
+    base_fn: rosenbrock
+    axis_scales: [1.0, 0.6, 1.4]
+    reward_scale: 200.0

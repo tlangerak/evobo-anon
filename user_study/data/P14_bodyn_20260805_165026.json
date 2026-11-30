@@ -1,0 +1,784 @@
+{
+  "participant_id": "P14",
+  "play_secs": 30.0,
+  "bo_mode": "bodyn",
+  "metric": "points_per_life",
+  "phase_interval": 5,
+  "schedule": [
+    {
+      "action": "add",
+      "param": "climb_speed"
+    },
+    {
+      "action": "add",
+      "param": "sink_speed"
+    },
+    {
+      "action": "add",
+      "param": "game_speed"
+    },
+    {
+      "action": "remove",
+      "param": "climb_speed"
+    },
+    {
+      "action": "add",
+      "param": "climb_duration"
+    }
+  ],
+  "fixed_params": {
+    "climb_speed": 0.0769148786828607
+  },
+  "param_defs": {
+    "game_speed": {
+      "bounds": [
+        0.25,
+        4
+      ],
+      "enabled": true
+    },
+    "sink_speed": {
+      "bounds": [
+        0.05,
+        0.5
+      ],
+      "enabled": true
+    },
+    "climb_speed": {
+      "bounds": [
+        0.05,
+        0.5
+      ],
+      "enabled": false
+    },
+    "climb_duration": {
+      "bounds": [
+        5.0,
+        500.0
+      ],
+      "enabled": true
+    }
+  },
+  "param_change_log": [
+    {
+      "trial": 6,
+      "action": "add",
+      "param": "sink_speed"
+    },
+    {
+      "trial": 11,
+      "action": "add",
+      "param": "game_speed"
+    },
+    {
+      "trial": 16,
+      "action": "remove",
+      "param": "climb_speed",
+      "fixed_at": 0.0769148786828607
+    },
+    {
+      "trial": 21,
+      "action": "add",
+      "param": "climb_duration"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "697937aa",
+      "round": 1,
+      "values": {
+        "climb_speed": 0.32965309321880343
+      },
+      "optimized_values": {
+        "climb_speed": 0.32965309321880343
+      },
+      "total_score": 5,
+      "total_deaths": 5,
+      "max_score": 3,
+      "life_distances": [
+        509.4,
+        528.3,
+        513.54,
+        2143.44,
+        1043.82,
+        663.84
+      ],
+      "points_per_life": 0.8333,
+      "distance_per_life": 900.39,
+      "max_score_metric": 3.0,
+      "outcome": 0.8333
+    },
+    {
+      "trial_id": "dc27ac1d",
+      "round": 2,
+      "values": {
+        "climb_speed": 0.09989292658865452
+      },
+      "optimized_values": {
+        "climb_speed": 0.09989292658865452
+      },
+      "total_score": 5,
+      "total_deaths": 4,
+      "max_score": 5,
+      "life_distances": [
+        501.47999999999996,
+        596.34,
+        3210.48,
+        500.4,
+        594.0
+      ],
+      "points_per_life": 1.0,
+      "distance_per_life": 1080.54,
+      "max_score_metric": 5.0,
+      "outcome": 1.0
+    },
+    {
+      "trial_id": "f9547580",
+      "round": 3,
+      "values": {
+        "climb_speed": 0.2478526383638382
+      },
+      "optimized_values": {
+        "climb_speed": 0.2478526383638382
+      },
+      "total_score": 4,
+      "total_deaths": 5,
+      "max_score": 3,
+      "life_distances": [
+        529.38,
+        1140.84,
+        513.36,
+        559.62,
+        2209.68,
+        449.64
+      ],
+      "points_per_life": 0.6667,
+      "distance_per_life": 900.42,
+      "max_score_metric": 3.0,
+      "outcome": 0.6667
+    },
+    {
+      "trial_id": "31816ec0",
+      "round": 4,
+      "values": {
+        "climb_speed": 0.0769148786828607
+      },
+      "optimized_values": {
+        "climb_speed": 0.0769148786828607
+      },
+      "total_score": 8,
+      "total_deaths": 1,
+      "max_score": 8,
+      "life_distances": [
+        499.85999999999996,
+        4900.139999999999
+      ],
+      "points_per_life": 4.0,
+      "distance_per_life": 2700.0,
+      "max_score_metric": 8.0,
+      "outcome": 4.0
+    },
+    {
+      "trial_id": "6926eda9",
+      "round": 5,
+      "values": {
+        "climb_speed": 0.49957318007946017
+      },
+      "optimized_values": {
+        "climb_speed": 0.49957318007946017
+      },
+      "total_score": 0,
+      "total_deaths": 10,
+      "max_score": 0,
+      "life_distances": [
+        465.12,
+        501.84,
+        498.59999999999997,
+        590.5799999999999,
+        556.74,
+        523.98,
+        498.24,
+        498.96,
+        499.14,
+        502.2,
+        266.58
+      ],
+      "points_per_life": 0.0,
+      "distance_per_life": 491.0891,
+      "max_score_metric": 0.0,
+      "outcome": 0.0
+    },
+    {
+      "trial_id": "50d85599",
+      "round": 6,
+      "values": {
+        "climb_speed": 0.05,
+        "sink_speed": 0.39249759912490845
+      },
+      "optimized_values": {
+        "climb_speed": 0.05,
+        "sink_speed": 0.39249759912490845
+      },
+      "total_score": 6,
+      "total_deaths": 4,
+      "max_score": 3,
+      "life_distances": [
+        498.96,
+        2125.98,
+        498.78,
+        498.96,
+        1777.86
+      ],
+      "points_per_life": 1.2,
+      "distance_per_life": 1080.108,
+      "max_score_metric": 3.0,
+      "outcome": 1.2
+    },
+    {
+      "trial_id": "72c91f3f",
+      "round": 7,
+      "values": {
+        "climb_speed": 0.05161478705704212,
+        "sink_speed": 0.25994240045547484
+      },
+      "optimized_values": {
+        "climb_speed": 0.05161478705704212,
+        "sink_speed": 0.25994240045547484
+      },
+      "total_score": 6,
+      "total_deaths": 4,
+      "max_score": 3,
+      "life_distances": [
+        2124.0,
+        1043.82,
+        1043.1,
+        1044.36,
+        146.88
+      ],
+      "points_per_life": 1.2,
+      "distance_per_life": 1080.432,
+      "max_score_metric": 3.0,
+      "outcome": 1.2
+    },
+    {
+      "trial_id": "f357abba",
+      "round": 8,
+      "values": {
+        "climb_speed": 0.13682283088564873,
+        "sink_speed": 0.4235075294971466
+      },
+      "optimized_values": {
+        "climb_speed": 0.13682283088564873,
+        "sink_speed": 0.4235075294971466
+      },
+      "total_score": 5,
+      "total_deaths": 5,
+      "max_score": 2,
+      "life_distances": [
+        1041.6599999999999,
+        502.38,
+        1044.72,
+        1040.76,
+        498.06,
+        1273.32
+      ],
+      "points_per_life": 0.8333,
+      "distance_per_life": 900.15,
+      "max_score_metric": 2.0,
+      "outcome": 0.8333
+    },
+    {
+      "trial_id": "fa490612",
+      "round": 9,
+      "values": {
+        "climb_speed": 0.4105089008808136,
+        "sink_speed": 0.4978912740945816
+      },
+      "optimized_values": {
+        "climb_speed": 0.4105089008808136,
+        "sink_speed": 0.4978912740945816
+      },
+      "total_score": 0,
+      "total_deaths": 11,
+      "max_score": 0,
+      "life_distances": [
+        434.34,
+        499.14,
+        517.14,
+        550.62,
+        501.84,
+        498.78,
+        499.14,
+        526.86,
+        517.5,
+        382.86,
+        211.32,
+        262.98
+      ],
+      "points_per_life": 0.0,
+      "distance_per_life": 450.21,
+      "max_score_metric": 0.0,
+      "outcome": 0.0
+    },
+    {
+      "trial_id": "489a448d",
+      "round": 10,
+      "values": {
+        "climb_speed": 0.051387530192732817,
+        "sink_speed": 0.061219445616006854
+      },
+      "optimized_values": {
+        "climb_speed": 0.051387530192732817,
+        "sink_speed": 0.061219445616006854
+      },
+      "total_score": 7,
+      "total_deaths": 3,
+      "max_score": 5,
+      "life_distances": [
+        3208.14,
+        499.5,
+        1040.04,
+        654.66
+      ],
+      "points_per_life": 1.75,
+      "distance_per_life": 1350.585,
+      "max_score_metric": 5.0,
+      "outcome": 1.75
+    },
+    {
+      "trial_id": "2523df63",
+      "round": 11,
+      "values": {
+        "climb_speed": 0.0838481467217207,
+        "game_speed": 1.3235870152711868,
+        "sink_speed": 0.10506472513079643
+      },
+      "optimized_values": {
+        "climb_speed": 0.0838481467217207,
+        "game_speed": 1.3235870152711868,
+        "sink_speed": 0.10506472513079643
+      },
+      "total_score": 7,
+      "total_deaths": 6,
+      "max_score": 2,
+      "life_distances": [
+        1045.4219681417942,
+        1044.468985490799,
+        1636.9859487470983,
+        1587.669096558094,
+        502.2218570744991,
+        1045.1837224790454,
+        287.32426927506924
+      ],
+      "points_per_life": 1.0,
+      "distance_per_life": 1021.3251,
+      "max_score_metric": 2.0,
+      "outcome": 1.0
+    },
+    {
+      "trial_id": "f60b9e02",
+      "round": 12,
+      "values": {
+        "climb_speed": 0.15097246915102006,
+        "game_speed": 2.6712633818387985,
+        "sink_speed": 0.07315179388970137
+      },
+      "optimized_values": {
+        "climb_speed": 0.15097246915102006,
+        "game_speed": 2.6712633818387985,
+        "sink_speed": 0.07315179388970137
+      },
+      "total_score": 13,
+      "total_deaths": 14,
+      "max_score": 4,
+      "life_distances": [
+        2682.5361133101583,
+        1063.590228112936,
+        507.7537436199188,
+        506.3112613937259,
+        505.3496065762639,
+        506.3112613937259,
+        506.7920888024569,
+        1052.5311977121235,
+        506.7920888024569,
+        1603.5594081178308,
+        506.7920888024569,
+        506.7920888024569,
+        1600.6744436654449,
+        2147.8560348013043,
+        220.69978060752152
+      ],
+      "points_per_life": 0.8667,
+      "distance_per_life": 961.6228,
+      "max_score_metric": 4.0,
+      "outcome": 0.8667
+    },
+    {
+      "trial_id": "2d5dc78f",
+      "round": 13,
+      "values": {
+        "climb_speed": 0.06490792557597161,
+        "game_speed": 3.4952788949012756,
+        "sink_speed": 0.44476103186607363
+      },
+      "optimized_values": {
+        "climb_speed": 0.06490792557597161,
+        "game_speed": 3.4952788949012756,
+        "sink_speed": 0.44476103186607363
+      },
+      "total_score": 11,
+      "total_deaths": 24,
+      "max_score": 2,
+      "life_distances": [
+        503.3201608657837,
+        512.1282636809349,
+        1603.7038625586033,
+        1059.4889386224747,
+        1059.4889386224747,
+        1608.7370641672612,
+        513.3865640830994,
+        512.7574138820172,
+        1056.3431876170634,
+        513.3865640830994,
+        512.7574138820172,
+        597.6926910281181,
+        512.7574138820172,
+        511.49911347985267,
+        512.7574138820172,
+        512.1282636809349,
+        514.6448644852638,
+        1057.601488019228,
+        511.49911347985267,
+        1057.601488019228,
+        1058.8597884213925,
+        513.3865640830994,
+        512.7574138820172,
+        512.1282636809349,
+        1037.4686815845967
+      ],
+      "points_per_life": 0.44,
+      "distance_per_life": 755.1312,
+      "max_score_metric": 2.0,
+      "outcome": 0.44
+    },
+    {
+      "trial_id": "070b3516",
+      "round": 14,
+      "values": {
+        "climb_speed": 0.46904325783252715,
+        "game_speed": 0.2563972536008805,
+        "sink_speed": 0.05837901812046767
+      },
+      "optimized_values": {
+        "climb_speed": 0.46904325783252715,
+        "game_speed": 0.2563972536008805,
+        "sink_speed": 0.05837901812046767
+      },
+      "total_score": 0,
+      "total_deaths": 3,
+      "max_score": 0,
+      "life_distances": [
+        46.15150564815849,
+        526.773285468081,
+        497.46707938150035,
+        314.52251099220007
+      ],
+      "points_per_life": 0.0,
+      "distance_per_life": 346.2286,
+      "max_score_metric": 0.0,
+      "outcome": 0.0
+    },
+    {
+      "trial_id": "ba936df8",
+      "round": 15,
+      "values": {
+        "climb_speed": 0.05162392710335553,
+        "game_speed": 0.4894948899745941,
+        "sink_speed": 0.05625793435610831
+      },
+      "optimized_values": {
+        "climb_speed": 0.05162392710335553,
+        "game_speed": 0.4894948899745941,
+        "sink_speed": 0.05625793435610831
+      },
+      "total_score": 4,
+      "total_deaths": 0,
+      "max_score": 4,
+      "life_distances": [
+        2643.272405862808
+      ],
+      "points_per_life": 4.0,
+      "distance_per_life": 2643.2724,
+      "max_score_metric": 4.0,
+      "outcome": 4.0
+    },
+    {
+      "trial_id": "48176135",
+      "round": 16,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "game_speed": 0.881389319896698,
+        "sink_speed": 0.057973327301442626
+      },
+      "optimized_values": {
+        "game_speed": 0.881389319896698,
+        "sink_speed": 0.057973327301442626
+      },
+      "total_score": 7,
+      "total_deaths": 1,
+      "max_score": 6,
+      "life_distances": [
+        1038.6820579254627,
+        3721.9308200597766
+      ],
+      "points_per_life": 3.5,
+      "distance_per_life": 2380.3064,
+      "max_score_metric": 6.0,
+      "outcome": 3.5
+    },
+    {
+      "trial_id": "a0f14321",
+      "round": 17,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "game_speed": 0.7958710003350561,
+        "sink_speed": 0.05
+      },
+      "optimized_values": {
+        "game_speed": 0.7958710003350561,
+        "sink_speed": 0.05
+      },
+      "total_score": 5,
+      "total_deaths": 2,
+      "max_score": 3,
+      "life_distances": [
+        2120.916628792891,
+        1581.2683383057029,
+        596.9510025113121
+      ],
+      "points_per_life": 1.6667,
+      "distance_per_life": 1433.0453,
+      "max_score_metric": 3.0,
+      "outcome": 1.6667
+    },
+    {
+      "trial_id": "1a567a8c",
+      "round": 18,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "game_speed": 0.704753807050323,
+        "sink_speed": 0.10024373615492983
+      },
+      "optimized_values": {
+        "game_speed": 0.704753807050323,
+        "sink_speed": 0.10024373615492983
+      },
+      "total_score": 6,
+      "total_deaths": 0,
+      "max_score": 6,
+      "life_distances": [
+        3805.797413757013
+      ],
+      "points_per_life": 6.0,
+      "distance_per_life": 3805.7974,
+      "max_score_metric": 6.0,
+      "outcome": 6.0
+    },
+    {
+      "trial_id": "ec1a985a",
+      "round": 19,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "game_speed": 0.6707783153251292,
+        "sink_speed": 0.12799075925532089
+      },
+      "optimized_values": {
+        "game_speed": 0.6707783153251292,
+        "sink_speed": 0.12799075925532089
+      },
+      "total_score": 6,
+      "total_deaths": 0,
+      "max_score": 6,
+      "life_distances": [
+        3623.893264110317
+      ],
+      "points_per_life": 6.0,
+      "distance_per_life": 3623.8933,
+      "max_score_metric": 6.0,
+      "outcome": 6.0
+    },
+    {
+      "trial_id": "7f530ecd",
+      "round": 20,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "game_speed": 0.6764265912783071,
+        "sink_speed": 0.13560549732456362
+      },
+      "optimized_values": {
+        "game_speed": 0.6764265912783071,
+        "sink_speed": 0.13560549732456362
+      },
+      "total_score": 4,
+      "total_deaths": 2,
+      "max_score": 4,
+      "life_distances": [
+        575.6660862414905,
+        2666.230109246226,
+        411.9032084930123
+      ],
+      "points_per_life": 1.3333,
+      "distance_per_life": 1217.9331,
+      "max_score_metric": 4.0,
+      "outcome": 1.3333
+    },
+    {
+      "trial_id": "eff9fc5e",
+      "round": 21,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "climb_duration": 68.0992366373539,
+        "game_speed": 0.698391189463957,
+        "sink_speed": 0.09965966935949375
+      },
+      "optimized_values": {
+        "climb_duration": 68.0992366373539,
+        "game_speed": 0.698391189463957,
+        "sink_speed": 0.09965966935949375
+      },
+      "total_score": 0,
+      "total_deaths": 9,
+      "max_score": 0,
+      "life_distances": [
+        497.938950264012,
+        500.70457937428927,
+        527.6066079924409,
+        499.8246064755647,
+        318.67589975240355,
+        318.80161016650703,
+        318.67589975240355,
+        318.298768510093,
+        318.67589975240355,
+        153.869546862699
+      ],
+      "points_per_life": 0.0,
+      "distance_per_life": 377.3072,
+      "max_score_metric": 0.0,
+      "outcome": 0.0
+    },
+    {
+      "trial_id": "b909ccc9",
+      "round": 22,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "climb_duration": 433.6171266436577,
+        "game_speed": 0.7047122500576928,
+        "sink_speed": 0.11482350643724158
+      },
+      "optimized_values": {
+        "climb_duration": 433.6171266436577,
+        "game_speed": 0.7047122500576928,
+        "sink_speed": 0.11482350643724158
+      },
+      "total_score": 5,
+      "total_deaths": 2,
+      "max_score": 4,
+      "life_distances": [
+        2665.080787268182,
+        500.1624723559468,
+        641.2176763274946
+      ],
+      "points_per_life": 1.6667,
+      "distance_per_life": 1268.8203,
+      "max_score_metric": 4.0,
+      "outcome": 1.6667
+    },
+    {
+      "trial_id": "6f277c2d",
+      "round": 23,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "climb_duration": 47.76448272168636,
+        "game_speed": 0.7053904493657939,
+        "sink_speed": 0.11139512685741007
+      },
+      "optimized_values": {
+        "climb_duration": 47.76448272168636,
+        "game_speed": 0.7053904493657939,
+        "sink_speed": 0.11139512685741007
+      },
+      "total_score": 0,
+      "total_deaths": 10,
+      "max_score": 0,
+      "life_distances": [
+        390.4336137239669,
+        412.52644259810353,
+        392.7190787799121,
+        297.6183383964157,
+        364.2777358614833,
+        432.07986585452335,
+        346.1209856948077,
+        317.6796427763789,
+        393.0999896225696,
+        325.9327110339587,
+        137.8897250420254
+      ],
+      "points_per_life": 0.0,
+      "distance_per_life": 346.398,
+      "max_score_metric": 0.0,
+      "outcome": 0.0
+    },
+    {
+      "trial_id": "4c6ad426",
+      "round": 24,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "climb_duration": 259.5607690309889,
+        "game_speed": 0.7048354475049485,
+        "sink_speed": 0.11055708184739699
+      },
+      "optimized_values": {
+        "climb_duration": 259.5607690309889,
+        "game_speed": 0.7048354475049485,
+        "sink_speed": 0.11055708184739699
+      },
+      "total_score": 6,
+      "total_deaths": 0,
+      "max_score": 6,
+      "life_distances": [
+        3807.126379571129
+      ],
+      "points_per_life": 6.0,
+      "distance_per_life": 3807.1264,
+      "max_score_metric": 6.0,
+      "outcome": 6.0
+    },
+    {
+      "trial_id": "a2e8a0ef",
+      "round": 25,
+      "values": {
+        "climb_speed": 0.0769148786828607,
+        "climb_duration": 280.83990871407417,
+        "game_speed": 0.7054098757919628,
+        "sink_speed": 0.10866311004458404
+      },
+      "optimized_values": {
+        "climb_duration": 280.83990871407417,
+        "game_speed": 0.7054098757919628,
+        "sink_speed": 0.10866311004458404
+      },
+      "total_score": 5,
+      "total_deaths": 2,
+      "max_score": 3,
+      "life_distances": [
+        1582.4741907591417,
+        2122.1127457399934,
+        105.7691567762469
+      ],
+      "points_per_life": 1.6667,
+      "distance_per_life": 1270.1187,
+      "max_score_metric": 3.0,
+      "outcome": 1.6667
+    }
+  ]
+}

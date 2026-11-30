@@ -1,0 +1,58 @@
+{
+  "commit": "redacted",
+  "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "torch": "2.15.0",
+  "threads": {
+    "torch_num_threads": 1,
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "N_TRIALS": 100,
+  "T": 30,
+  "LAM_VALUES": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25
+  ],
+  "METHODS": [
+    "Ours",
+    "Reset",
+    "Point Embed"
+  ],
+  "INITIAL_PARAMS": [
+    "x0",
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5"
+  ],
+  "hyperparameters": {
+    "safe_cholesky": {
+      "init_jitter": 1e-06,
+      "max_iters": 6
+    },
+    "gaussian_process": {
+      "fit": {
+        "max_iter": 100,
+        "n_restarts": 5,
+        "ell_init": 0.3,
+        "noise_init": 0.01,
+        "lengthscale_min": 0.1,
+        "lengthscale_max": 0.8
+      },
+      "hyperparameter_bounds": {
+        "noise_floor": 0.0001,
+        "noise_max": 0.5,
+        "outputscale_min": 0.1
+      },
+      "predict": {
+        "var_floor": 0.001
+      }
+    }
+  }
+}

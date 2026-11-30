@@ -1,0 +1,183 @@
+========================================================================
+  STUDY 3 v2 — Phase-Averaged Local Regret (phase_local)
+========================================================================
+
+--- Means (method × lam) ---
+lam            0.05    0.10    0.15    0.20    0.25
+method                                             
+Conditional  0.7099  1.0600  1.1878  1.3474  1.4607
+Ours         0.4946  0.6475  0.8932  0.9746  1.0191
+Point Embed  0.6195  0.8641  1.1717  1.3027  1.3740
+Reset        0.7165  1.0618  1.2597  1.4310  1.7315
+
+--- SDs (method × lam) ---
+lam            0.05    0.10    0.15    0.20    0.25
+method                                             
+Conditional  0.6174  0.6657  0.6743  0.7201  0.7634
+Ours         0.4149  0.4375  0.5615  0.5594  0.5023
+Point Embed  0.4848  0.5952  0.6903  0.6695  0.6962
+Reset        0.5031  0.7124  0.8109  0.7344  0.7824
+
+--- N per cell (method × lam) ---
+lam          0.05  0.10  0.15  0.20  0.25
+method                                   
+Conditional   100   100   100   100   100
+Ours          100   100   100   100   100
+Point Embed   100   100   100   100   100
+Reset         100   100   100   100   100
+
+--- Shapiro-Wilk normality (per method × lam cell) ---
+     method  lam        W            p  normal
+Conditional 0.05 0.858981 2.583442e-08   False
+Conditional 0.10 0.932354 6.786385e-05   False
+Conditional 0.15 0.959524 3.719202e-03   False
+Conditional 0.20 0.939308 1.749714e-04   False
+Conditional 0.25 0.954430 1.643618e-03   False
+       Ours 0.05 0.884410 2.802525e-07   False
+       Ours 0.10 0.951247 1.003162e-03   False
+       Ours 0.15 0.928649 4.174988e-05   False
+       Ours 0.20 0.908753 3.736308e-06   False
+       Ours 0.25 0.935367 1.016976e-04   False
+Point Embed 0.05 0.917720 1.067551e-05   False
+Point Embed 0.10 0.931683 6.209060e-05   False
+Point Embed 0.15 0.934305 8.809227e-05   False
+Point Embed 0.20 0.971303 2.783771e-02   False
+Point Embed 0.25 0.934301 8.804602e-05   False
+      Reset 0.05 0.950425 8.849411e-04   False
+      Reset 0.10 0.920746 1.542104e-05   False
+      Reset 0.15 0.926059 2.994549e-05   False
+      Reset 0.20 0.965107 9.455309e-03   False
+      Reset 0.25 0.967921 1.535858e-02   False
+  → Cells failing normality: 20/20
+
+--- Levene's test ---
+  Method: W=21.2960, p=0.0000
+  lam:    W=11.6302, p=0.0000
+
+--- Kruskal-Wallis ---
+  Method: H=94.0974, p=2.8859e-20  *SIGNIFICANT*
+  lam:    H=324.2080, p=6.4801e-69  *SIGNIFICANT*
+
+--- Post-hoc: pairwise MWU (Bonferroni) – method within each lam ---
+
+  lam = 0.05
+          A           B      U    p-unc   p-corr   sig
+Conditional        Ours 5978.5 0.016865 0.101188 False
+Conditional Point Embed 5315.0 0.442222 1.000000 False
+Conditional       Reset 4699.0 0.462803 1.000000 False
+       Ours Point Embed 4310.0 0.092041 0.552245 False
+       Ours       Reset 3661.0 0.001074 0.006441  True
+Point Embed       Reset 4466.0 0.192386 1.000000 False
+
+  lam = 0.1
+          A           B      U    p-unc   p-corr   sig
+Conditional        Ours 6911.0 0.000003 0.000018  True
+Conditional Point Embed 5894.0 0.029023 0.174141 False
+Conditional       Reset 5107.0 0.794693 1.000000 False
+       Ours Point Embed 4005.0 0.015101 0.090604 False
+       Ours       Reset 3256.0 0.000020 0.000123  True
+Point Embed       Reset 4259.5 0.070590 0.423538 False
+
+  lam = 0.15
+          A           B      U    p-unc   p-corr   sig
+Conditional        Ours 6272.0 0.001891 0.011349  True
+Conditional Point Embed 5119.0 0.772167 1.000000 False
+Conditional       Reset 4920.0 0.845981 1.000000 False
+       Ours Point Embed 3759.0 0.002437 0.014624  True
+       Ours       Reset 3710.0 0.001629 0.009771  True
+Point Embed       Reset 4830.0 0.678761 1.000000 False
+
+  lam = 0.2
+          A           B      U    p-unc   p-corr   sig
+Conditional        Ours 6584.0 0.000109 0.000655  True
+Conditional Point Embed 5063.0 0.878626 1.000000 False
+Conditional       Reset 4647.0 0.389076 1.000000 False
+       Ours Point Embed 3505.0 0.000261 0.001563  True
+       Ours       Reset 3071.0 0.000002 0.000015  True
+Point Embed       Reset 4552.0 0.274211 1.000000 False
+
+  lam = 0.25
+          A           B      U        p-unc       p-corr   sig
+Conditional        Ours 6696.0 3.431422e-05 2.058853e-04  True
+Conditional Point Embed 5279.0 4.961982e-01 1.000000e+00 False
+Conditional       Reset 3940.0 9.631926e-03 5.779155e-02 False
+       Ours Point Embed 3442.0 1.414733e-04 8.488399e-04  True
+       Ours       Reset 2296.0 3.956384e-11 2.373830e-10  True
+Point Embed       Reset 3636.0 8.636045e-04 5.181627e-03  True
+
+--- Post-hoc: pairwise MWU (Bonferroni) – lam within each method ---
+
+  method = Conditional
+   A    B      U        p-unc       p-corr   sig
+0.05 0.10 3215.5 1.306498e-05 1.306498e-04  True
+0.05 0.15 2764.5 4.735235e-08 4.735235e-07  True
+0.05 0.20 2243.0 1.637029e-11 1.637029e-10  True
+0.05 0.25 2030.0 3.997573e-13 3.997573e-12  True
+0.10 0.15 4402.5 1.446455e-01 1.000000e+00 False
+0.10 0.20 3768.5 2.631351e-03 2.631351e-02  True
+0.10 0.25 3441.5 1.407758e-04 1.407758e-03  True
+0.15 0.20 4391.5 1.373891e-01 1.000000e+00 False
+0.15 0.25 3997.5 1.435414e-02 1.435414e-01 False
+0.20 0.25 4588.0 3.146766e-01 1.000000e+00 False
+
+  method = Ours
+   A    B      U        p-unc       p-corr   sig
+0.05 0.10 3875.0 6.003073e-03 6.003073e-02 False
+0.05 0.15 2761.0 4.512198e-08 4.512198e-07  True
+0.05 0.20 2234.0 1.406819e-11 1.406819e-10  True
+0.05 0.25 1887.0 2.847732e-14 2.847732e-13  True
+0.10 0.15 3746.0 2.192828e-03 2.192828e-02  True
+0.10 0.20 3238.0 1.677181e-05 1.677181e-04  True
+0.10 0.25 2833.0 1.199290e-07 1.199290e-06  True
+0.15 0.20 4499.5 2.218220e-01 1.000000e+00 False
+0.15 0.25 4166.5 4.181630e-02 4.181630e-01 False
+0.20 0.25 4579.5 3.047858e-01 1.000000e+00 False
+
+  method = Point Embed
+   A    B      U        p-unc       p-corr   sig
+0.05 0.10 3738.0 2.053723e-03 2.053723e-02  True
+0.05 0.15 2531.5 1.636674e-09 1.636674e-08  True
+0.05 0.20 2040.0 4.787019e-13 4.787019e-12  True
+0.05 0.25 1772.0 3.119252e-15 3.119252e-14  True
+0.10 0.15 3653.5 1.006119e-03 1.006119e-02  True
+0.10 0.20 3041.0 1.706666e-06 1.706666e-05  True
+0.10 0.25 2764.0 4.702808e-08 4.702808e-07  True
+0.15 0.20 4306.5 9.040401e-02 9.040401e-01 False
+0.15 0.25 4044.0 1.956129e-02 1.956129e-01 False
+0.20 0.25 4798.0 6.224757e-01 1.000000e+00 False
+
+  method = Reset
+   A    B      U        p-unc       p-corr   sig
+0.05 0.10 3600.0 6.272754e-04 6.272754e-03  True
+0.05 0.15 2968.0 6.914622e-07 6.914622e-06  True
+0.05 0.20 2154.0 3.584475e-12 3.584475e-11  True
+0.05 0.25 1404.0 1.560754e-18 1.560754e-17  True
+0.10 0.15 4298.0 8.652164e-02 8.652164e-01 False
+0.10 0.20 3440.0 1.387057e-04 1.387057e-03  True
+0.10 0.25 2555.0 2.331240e-09 2.331240e-08  True
+0.15 0.20 4198.5 5.032888e-02 5.032888e-01 False
+0.15 0.25 3273.0 2.459211e-05 2.459211e-04  True
+0.20 0.25 3899.0 7.167640e-03 7.167640e-02 False
+
+--- Floor hits and phase statistics ---
+        method   lam | floor%  mean_phases  mean_phase_len
+   Conditional  0.05 |    1%          9.0                
+   Conditional   0.1 |    0%         17.1                
+   Conditional  0.15 |    0%         23.5                
+   Conditional   0.2 |    0%         31.2                
+   Conditional  0.25 |    0%         36.8                
+          Ours  0.05 |    3%          8.8                
+          Ours   0.1 |    2%         16.1                
+          Ours  0.15 |    0%         23.8                
+          Ours   0.2 |    0%         31.7                
+          Ours  0.25 |    0%         39.1                
+   Point Embed  0.05 |    2%          8.9                
+   Point Embed   0.1 |    1%         15.6                
+   Point Embed  0.15 |    0%         23.5                
+   Point Embed   0.2 |    0%         30.3                
+   Point Embed  0.25 |    0%         38.1                
+         Reset  0.05 |    2%          9.3                
+         Reset   0.1 |    1%         17.2                
+         Reset  0.15 |    0%         23.8                
+         Reset   0.2 |    0%         31.2                
+         Reset  0.25 |    0%         40.4                

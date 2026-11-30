@@ -1,0 +1,244 @@
+
+========================================================================
+  STUDY 1  —  edit_type = REMOVE
+========================================================================
+
+========================================================================
+  RESPONSE: Post-Edit Local Regret  (post_local)
+========================================================================
+
+--- Means (method × t_edit) ---
+t_edit            5      10      15      20      25
+method                                             
+Conditional  0.3585  0.4523  0.4105  0.4158  0.4351
+Oracle       0.1290  0.1290  0.1290  0.1327  0.1531
+Ours         0.3813  0.4246  0.4446  0.4146  0.4456
+Point Embed  0.4018  0.4462  0.4775  0.4588  0.4587
+Random       0.7142  0.7330  0.7985  0.9001  1.0927
+Reset        0.2062  0.3113  0.5232  0.7304  1.0113
+
+--- SDs (method × t_edit) ---
+t_edit            5      10      15      20      25
+method                                             
+Conditional  0.2741  0.3115  0.2946  0.3491  0.3516
+Oracle       0.2017  0.2017  0.2017  0.2017  0.2053
+Ours         0.2458  0.3173  0.3159  0.3058  0.3365
+Point Embed  0.2949  0.3056  0.3349  0.3424  0.3452
+Random       0.2385  0.2475  0.2302  0.2607  0.2889
+Reset        0.2500  0.2713  0.3062  0.3599  0.3221
+
+--- Shapiro-Wilk normality (per method × t_edit cell) ---
+     method  t_edit        W            p  normal
+Conditional       5 0.932429 6.854463e-05   False
+Conditional      10 0.948365 6.484507e-04   False
+Conditional      15 0.931669 6.197607e-05   False
+Conditional      20 0.885615 3.161141e-07   False
+Conditional      25 0.894655 7.993646e-07   False
+     Oracle       5 0.649732 4.204513e-14   False
+     Oracle      10 0.649732 4.204513e-14   False
+     Oracle      15 0.649732 4.204513e-14   False
+     Oracle      20 0.661673 7.519782e-14   False
+     Oracle      25 0.706584 7.698563e-13   False
+       Ours       5 0.965046 9.357263e-03   False
+       Ours      10 0.930834 5.551590e-05   False
+       Ours      15 0.917860 1.085627e-05   False
+       Ours      20 0.922427 1.897523e-05   False
+       Ours      25 0.914546 7.313197e-06   False
+Point Embed       5 0.934463 8.999440e-05   False
+Point Embed      10 0.928228 3.953668e-05   False
+Point Embed      15 0.919556 1.333209e-05   False
+Point Embed      20 0.892358 6.288491e-07   False
+Point Embed      25 0.904813 2.397682e-06   False
+     Random       5 0.977318 8.198760e-02    True
+     Random      10 0.955561 1.964901e-03   False
+     Random      15 0.957617 2.729214e-03   False
+     Random      20 0.982010 1.900599e-01    True
+     Random      25 0.988353 5.346192e-01    True
+      Reset       5 0.774341 4.337848e-11   False
+      Reset      10 0.887648 3.879445e-07   False
+      Reset      15 0.962216 5.803951e-03   False
+      Reset      20 0.969154 1.905092e-02   False
+      Reset      25 0.970009 2.214113e-02   False
+  → Cells failing normality (p ≤ 0.05): 27/30
+
+--- Levene's test for homogeneity of variance ---
+  Levene (across methods):  W=78.8983, p=0.0000  UNEQUAL variances
+  Levene (across t_edit):   W=43.8482, p=0.0000  UNEQUAL variances
+
+  → Assumptions violated: using Kruskal-Wallis + Mann-Whitney U (Bonferroni)
+
+--- Kruskal-Wallis (main effects) ---
+  Method:  H=1019.3835, p=3.8220e-218  *SIGNIFICANT*
+  t_edit:  H=99.7390, p=1.1179e-20  *SIGNIFICANT*
+
+--- Post-hoc: pairwise MWU (Bonferroni) – method within each t_edit ---
+
+  t_edit = 5
+          A           B      U        p-unc       p-corr   sig
+Conditional      Oracle 7872.0 2.170887e-12 3.256330e-11  True
+Conditional        Ours 4630.0 3.666049e-01 1.000000e+00 False
+Conditional Point Embed 4630.5 3.672487e-01 1.000000e+00 False
+Conditional      Random 1731.0 1.390756e-15 2.086134e-14  True
+Conditional       Reset 6868.5 4.958674e-06 7.438010e-05  True
+     Oracle        Ours 1712.0 9.133071e-16 1.369961e-14  True
+     Oracle Point Embed 1891.0 2.937469e-14 4.406204e-13  True
+     Oracle      Random  474.0 1.894864e-28 2.842296e-27  True
+     Oracle       Reset 3883.0 6.230874e-03 9.346311e-02 False
+       Ours Point Embed 4969.0 9.405935e-01 1.000000e+00 False
+       Ours      Random 1706.0 8.463754e-16 1.269563e-14  True
+       Ours       Reset 7340.0 1.077482e-08 1.616222e-07  True
+Point Embed      Random 2129.0 2.320000e-12 3.480000e-11  True
+Point Embed       Reset 7208.5 6.777791e-08 1.016669e-06  True
+     Random       Reset 9124.0 6.952026e-24 1.042804e-22  True
+
+  t_edit = 10
+          A           B      U        p-unc       p-corr   sig
+Conditional      Oracle 8390.0 1.171204e-16 1.756806e-15  True
+Conditional        Ours 5283.0 4.900324e-01 1.000000e+00 False
+Conditional Point Embed 5043.0 9.172931e-01 1.000000e+00 False
+Conditional      Random 2446.0 4.398326e-10 6.597489e-09  True
+Conditional       Reset 6344.0 1.028188e-03 1.542282e-02  True
+     Oracle        Ours 1847.0 1.285721e-14 1.928582e-13  True
+     Oracle Point Embed 1362.0 5.987660e-19 8.981490e-18  True
+     Oracle      Random  456.0 1.158891e-28 1.738336e-27  True
+     Oracle       Reset 2472.0 6.395632e-10 9.593448e-09  True
+       Ours Point Embed 4710.0 4.793421e-01 1.000000e+00 False
+       Ours      Random 2288.0 3.466634e-11 5.199951e-10  True
+       Ours       Reset 6019.5 1.278069e-02 1.917103e-01 False
+Point Embed      Random 2308.0 4.820358e-11 7.230537e-10  True
+Point Embed       Reset 6417.0 5.380418e-04 8.070627e-03  True
+     Random       Reset 8599.0 1.462056e-18 2.193083e-17  True
+
+  t_edit = 15
+          A           B      U        p-unc       p-corr   sig
+Conditional      Oracle 8360.0 2.139003e-16 3.208504e-15  True
+Conditional        Ours 4686.0 4.436732e-01 1.000000e+00 False
+Conditional Point Embed 4484.0 2.078254e-01 1.000000e+00 False
+Conditional      Random 1600.0 9.872940e-17 1.480941e-15  True
+Conditional       Reset 3891.0 6.758860e-03 1.013829e-01 False
+     Oracle        Ours 1448.0 3.838924e-18 5.758387e-17  True
+     Oracle Point Embed 1304.0 1.654322e-19 2.481483e-18  True
+     Oracle      Random  322.0 2.806464e-30 4.209696e-29  True
+     Oracle       Reset 1089.0 1.181654e-21 1.772481e-20  True
+       Ours Point Embed 4791.0 6.104391e-01 1.000000e+00 False
+       Ours      Random 1953.0 9.783918e-14 1.467588e-12  True
+       Ours       Reset 4170.0 4.268371e-02 6.402556e-01 False
+Point Embed      Random 2274.0 2.748422e-11 4.122633e-10  True
+Point Embed       Reset 4444.0 1.746851e-01 1.000000e+00 False
+     Random       Reset 7556.0 4.263010e-10 6.394514e-09  True
+
+  t_edit = 20
+          A           B      U        p-unc       p-corr   sig
+Conditional      Oracle 8156.0 1.234018e-14 1.851026e-13  True
+Conditional        Ours 4840.0 6.967432e-01 1.000000e+00 False
+Conditional Point Embed 4600.0 3.289981e-01 1.000000e+00 False
+Conditional      Random 1395.0 1.283161e-18 1.924741e-17  True
+Conditional       Reset 2541.0 1.889041e-09 2.833562e-08  True
+     Oracle        Ours 1711.5 9.222731e-16 1.383410e-14  True
+     Oracle Point Embed 1491.0 9.886801e-18 1.483020e-16  True
+     Oracle      Random  242.0 2.970387e-31 4.455580e-30  True
+     Oracle       Reset  612.0 7.882910e-27 1.182437e-25  True
+       Ours Point Embed 4753.0 5.469775e-01 1.000000e+00 False
+       Ours      Random 1268.0 7.687320e-20 1.153098e-18  True
+       Ours       Reset 2546.0 2.036675e-09 3.055013e-08  True
+Point Embed      Random 1603.0 1.050176e-16 1.575264e-15  True
+Point Embed       Reset 2896.0 2.752236e-07 4.128353e-06  True
+     Random       Reset 6392.0 6.739186e-04 1.010878e-02  True
+
+  t_edit = 25
+          A           B      U        p-unc       p-corr   sig
+Conditional      Oracle 8036.0 1.191693e-13 1.787540e-12  True
+Conditional        Ours 4824.0 6.680569e-01 1.000000e+00 False
+Conditional Point Embed 4773.0 5.799705e-01 1.000000e+00 False
+Conditional      Random  873.0 6.592506e-24 9.888759e-23  True
+Conditional       Reset 1212.0 2.155602e-20 3.233404e-19  True
+     Oracle        Ours 1873.0 2.170956e-14 3.256433e-13  True
+     Oracle Point Embed 1738.0 1.591810e-15 2.387716e-14  True
+     Oracle      Random  109.0 6.482157e-33 9.723235e-32  True
+     Oracle       Reset  230.0 2.177451e-31 3.266176e-30  True
+       Ours Point Embed 4943.0 8.901997e-01 1.000000e+00 False
+       Ours      Random  872.0 6.430530e-24 9.645795e-23  True
+       Ours       Reset 1245.0 4.570260e-20 6.855390e-19  True
+Point Embed      Random  921.0 2.160861e-23 3.241292e-22  True
+Point Embed       Reset 1315.0 2.203010e-19 3.304516e-18  True
+     Random       Reset 5613.0 1.345037e-01 1.000000e+00 False
+
+--- Post-hoc: pairwise MWU (Bonferroni) – t_edit within each method ---
+
+  method = Conditional
+ A  B      U    p-unc   p-corr   sig
+10 15 5382.0 0.351257 1.000000 False
+10 20 5483.0 0.238424 1.000000 False
+10 25 5306.0 0.455392 1.000000 False
+10  5 5874.0 0.032817 0.328169 False
+15 20 5151.0 0.713074 1.000000 False
+15 25 4961.0 0.925053 1.000000 False
+15  5 5517.0 0.206936 1.000000 False
+20 25 4783.0 0.596810 1.000000 False
+20  5 5354.0 0.387728 1.000000 False
+25  5 5523.0 0.201709 1.000000 False
+
+  method = Oracle
+ A  B      U    p-unc   p-corr   sig
+10 15 5000.0 1.000000 1.000000 False
+10 20 4868.0 0.747198 1.000000 False
+10 25 4295.5 0.084872 0.848716 False
+10  5 5000.0 1.000000 1.000000 False
+15 20 4868.0 0.747198 1.000000 False
+15 25 4295.5 0.084872 0.848716 False
+15  5 5000.0 1.000000 1.000000 False
+20 25 4418.0 0.154848 1.000000 False
+20  5 5132.0 0.747198 1.000000 False
+25  5 5704.5 0.084872 0.848716 False
+
+  method = Ours
+ A  B      U    p-unc  p-corr   sig
+10 15 4774.0 0.581644     1.0 False
+10 20 5038.5 0.926024     1.0 False
+10 25 4841.0 0.698551     1.0 False
+10  5 5211.0 0.607018     1.0 False
+15 20 5283.0 0.490032     1.0 False
+15 25 5086.0 0.834518     1.0 False
+15  5 5385.0 0.347481     1.0 False
+20 25 4796.0 0.619027     1.0 False
+20  5 5101.0 0.806022     1.0 False
+25  5 5306.0 0.455391     1.0 False
+
+  method = Point Embed
+ A  B      U    p-unc  p-corr   sig
+10 15 4821.0 0.662732     1.0 False
+10 20 5098.0 0.811702     1.0 False
+10 25 5065.0 0.874773     1.0 False
+10  5 5422.0 0.303062     1.0 False
+15 20 5224.0 0.584999     1.0 False
+15 25 5195.0 0.634617     1.0 False
+15  5 5612.0 0.135140     1.0 False
+20 25 4974.0 0.950319     1.0 False
+20  5 5374.0 0.361449     1.0 False
+25  5 5345.0 0.399929     1.0 False
+
+  method = Random
+ A  B      U        p-unc       p-corr   sig
+10 15 4222.0 5.746774e-02 5.746774e-01 False
+10 20 3186.0 9.375979e-06 9.375979e-05  True
+10 25 1693.0 6.526504e-16 6.526504e-15  True
+10  5 5298.5 4.665332e-01 1.000000e+00 False
+15 20 3754.5 2.349960e-03 2.349960e-02  True
+15 25 2061.0 6.976332e-13 6.976332e-12  True
+15  5 6057.0 9.838899e-03 9.838899e-02 False
+20 25 3112.0 3.990116e-06 3.990116e-05  True
+20  5 7050.0 5.507700e-07 5.507700e-06  True
+25  5 8459.0 2.901562e-17 2.901562e-16  True
+
+  method = Reset
+ A  B      U        p-unc       p-corr  sig
+10 15 2880.0 2.233530e-07 2.233530e-06 True
+10 20 1802.0 5.595454e-15 5.595454e-14 True
+10 25  595.0 5.207234e-27 5.207234e-26 True
+10  5 6432.5 4.649004e-04 4.649004e-03 True
+15 20 3321.0 4.109629e-05 4.109629e-04 True
+15 25 1460.0 5.223794e-18 5.223794e-17 True
+15  5 8166.0 1.024546e-14 1.024546e-13 True
+20 25 2795.0 7.186259e-08 7.186259e-07 True
+20  5 8898.0 1.648693e-21 1.648693e-20 True
+25  5 9634.0 1.000158e-29 1.000158e-28 True

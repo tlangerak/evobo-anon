@@ -1,0 +1,18 @@
+safe_cholesky:
+  init_jitter: 0.000001
+  max_iters: 6
+
+gaussian_process:
+  fit:
+    max_iter: 100
+    n_restarts: 5
+    ell_init: 0.3
+    noise_init: 0.01
+    lengthscale_min: 0.1
+    lengthscale_max: 0.8
+  hyperparameter_bounds:
+    noise_floor: 0.0001
+    noise_max: 0.5
+    outputscale_min: 0.1
+  predict:
+    var_floor: 0.001

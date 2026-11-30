@@ -1,0 +1,13 @@
+problem:
+  minimize: false
+
+optimizer:
+  n_initial_sobol: 5
+  n_sobol_new: 3
+  n_restarts: 10
+  n_restarts_surrogate: 5
+  raw_samples: 512
+  stratified_bins: 5
+
+initial_parameters: []
+parameters: {}
